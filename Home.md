@@ -1,1 +1,16 @@
-Welcome to the Nov1-Assignment-Wiki wiki!
+
+# Wiki for Assignment 3
+
+
+# Description
+This is the wiki portion of my third assignment. It is a simple demonstration of a Wiki
+
+# Table of Contents
+
+# Installation
+
+# Contributing
+
+# Credits
+
+# License
