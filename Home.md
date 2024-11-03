@@ -37,9 +37,9 @@ This is the wiki portion of my third assignment. It is a simple demonstration of
 <h1 id="credits">🙌 Credits</h1>
 <p>Special thanks to:</p>
 <ul>
-  <li>Our fantastic team members 👥</li>
-  <li>Open-source contributors who help improve the project 💻</li>
+  <li>Our fantastic team members and Instructor 👥</li>
   <li>The community for feedback and suggestions 🗣️</li>
+  <li>Mansoina Bakshi</li>
 </ul>
 
 ---
